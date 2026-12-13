@@ -16,6 +16,11 @@ __pycache__/
 data/
 *.pdf
 
+# Explicitly included source book
+!data/
+data/*
+!data/Hold Me Tight_ Seven Conversati - Dr. Sue Johnson.pdf
+
 # Streamlit and editor-local files
 .streamlit/secrets.toml
 .vscode/
